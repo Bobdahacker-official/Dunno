@@ -4,7 +4,7 @@
 
 *CAD assembly illustration. Physical testing is pending.*
 
-A two-level parts cassette with interchangeable drawer styles, up to eight configurable hardware compartments, and a wide tray for larger components. The face carries an engraved Quantz mark. The two drawer openings share the same dimensions, so the drawers can be swapped. Case size is **150 mm wide × 98 mm deep × 85 mm tall**.
+A two-level parts cassette with interchangeable drawer styles, up to eight configurable hardware compartments, and a wide tray for larger components. The chamfered face carries an engraved Quantz mark and etched accents. The drawer pulls and divider scoops use smoother contours. The two drawer openings share the same dimensions, so the drawers can be swapped. Case size is **150 mm wide × 98 mm deep × 85 mm tall**.
 
 ## Parts
 
@@ -41,4 +41,4 @@ This design uses removable trays with an open slide path. It is intended for tab
 
 All 5 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 82 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 3 plates. Its reference estimate for all shown copies is **12 h 24 min and 439 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 3 plates. Its reference estimate for all shown copies is **12 h 05 min and 438 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.

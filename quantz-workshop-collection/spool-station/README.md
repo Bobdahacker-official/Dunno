@@ -4,7 +4,7 @@
 
 *CAD assembly illustration. Physical testing is pending.*
 
-An open, serviceable roller cradle for a filament spool. Two lift-out roller assemblies rest in removable flat-printed cheeks. The spool runs on its flanges. The grooved rollers provide a defined running surface and print upright. Base footprint is **146 × 134 mm**.
+An open, serviceable roller cradle for a filament spool. Two lift-out roller assemblies rest in removable flat-printed cheeks. The spool runs on its flanges. The high-resolution roller profile uses radiused grooves and tapered bearing entries. The rollers print upright. Base footprint is **146 × 134 mm**.
 
 ## Parts and hardware
 
@@ -36,10 +36,10 @@ The digital checks use nominal 608 bearing and 8 mm shaft envelopes. Spool track
 
 | STL | Copies | Print dimensions |
 | --- | ---: | --- |
-| `base.stl` | 1 | 146 × 134 × 14 |
+| `base.stl` | 1 | 146 × 134 × 13.99 |
 | `cheek.stl` | 2 | 112 × 40 × 8 |
 | `roller.stl` | 2 | 35 × 35 × 107 |
 
 All 3 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 18 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 2 plates. Its reference estimate for all shown copies is **6 h 20 min and 199 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 2 plates. Its reference estimate for all shown copies is **5 h 42 min and 198 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.

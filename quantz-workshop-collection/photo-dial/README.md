@@ -4,7 +4,7 @@
 
 *CAD assembly illustration. Physical testing is pending.*
 
-A hand-turned **122 mm indexed photo platform** for small parts and product close-ups. It combines a 24-mark engraved dial, a hollow pedestal around a 608 bearing, three repositionable fixture clamps, and two rear support blocks for a sweep card. Base footprint is **142 × 159 mm**. A fixed engraved pointer sits just ahead of the dial.
+A hand-turned **122 mm indexed photo platform** for small parts and product close-ups. It combines a engraved dial with 24 major marks, 48 intermediate marks, concentric reference grooves and a scalloped grip, a hollow pedestal around a 608 bearing, three repositionable fixture clamps, and two rear support blocks for a sweep card. Base footprint is **142 × 159 mm**. A fixed engraved pointer sits just ahead of the dial.
 
 ## Parts and hardware
 
@@ -39,11 +39,11 @@ The digital checks include the nominal bearing and shaft fits, and clearance bet
 | STL | Copies | Print dimensions |
 | --- | ---: | --- |
 | `base.stl` | 1 | 142 × 159 × 16 |
-| `dial.stl` | 1 | 122 × 122 × 8 |
+| `dial.stl` | 1 | 121.96 × 121.96 × 8 |
 | `axle-spacer.stl` | 2 | 12 × 12 × 2.6 |
-| `prop-clamp.stl` | 3 | 35 × 15 × 13.9 |
+| `prop-clamp.stl` | 3 | 35 × 15 × 13.89 |
 | `sweep-support.stl` | 2 | 34 × 26 × 22.9 |
 
 All 5 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 38 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 2 plates. Its reference estimate for all shown copies is **4 h 05 min and 136 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 2 plates. Its reference estimate for all shown copies is **4 h 17 min and 137 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.

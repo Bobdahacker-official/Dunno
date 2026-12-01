@@ -12,7 +12,7 @@ A two-station reconfigurable workbench organiser. Both stations accept the same 
 | --- | ---: | --- |
 | Base | 1 | 150 × 101 mm footprint, eight tapered indexing studs and two 4.4 mm fixing holes. |
 | Grip cup | 1 | Tall recessed pocket for small pliers or flush cutters, with a lowered access opening. |
-| Hex index | 1 | Six labelled positions for 2, 2.5, 3, 4, 5 and 6 mm hex keys. Lead-ins make each hole easier to locate. |
+| Hex index | 1 | Six labelled positions for 2, 2.5, 3, 4, 5 and 6 mm hex keys. Tapered lead-ins locate the keys. The base has etched station IDs and the bits bin has textured floors. |
 | Bits bin | 1 | Two rounded pockets sized for short bits, screws and consumables. |
 
 Set a module into either station and press gently until it rests on the floor of the base. The four pins per station are 5 mm nominal. The sockets are 5.55 mm wide with 0.45 mm nominal depth clearance. Modules lift straight upward. Any two of the three included modules fit at once. Print a second base to use more stations.
@@ -30,10 +30,10 @@ All components print flat in the supplied orientation. Check the fit on your own
 | STL | Copies | Print dimensions |
 | --- | ---: | --- |
 | `base.stl` | 1 | 150 × 101 × 10 |
-| `grip-cup.stl` | 1 | 66 × 55 × 43 |
+| `grip-cup.stl` | 1 | 66 × 55 × 42.99 |
 | `hex-index.stl` | 1 | 66 × 55 × 21 |
 | `bits-bin.stl` | 1 | 66 × 55 × 25 |
 
 All 4 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 9 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 2 plates. Its reference estimate for all shown copies is **4 h 39 min and 156 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 2 plates. Its reference estimate for all shown copies is **4 h 31 min and 156 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
