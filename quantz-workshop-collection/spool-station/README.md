@@ -4,14 +4,14 @@
 
 *CAD assembly illustration. Physical testing is pending.*
 
-An open, serviceable roller cradle for a filament spool. Two lift-out roller assemblies rest in removable flat-printed cheeks. The spool runs on its flanges. The high-resolution roller profile uses radiused grooves and tapered bearing entries. The rollers print upright. Base footprint is **146 × 134 mm**.
+An open, serviceable roller cradle for a filament spool. Two lift-out roller assemblies rest in removable, curved truss cheeks above a hollow two-web base. The spool runs on its flanges. The turned roller profile uses shallow, closely spaced circumferential grooves, rounded shoulders, and tapered bearing entries. The rollers print upright. Base footprint is **146 × 134 mm**.
 
 ## Parts and hardware
 
 | Item | Quantity | Detail |
 | --- | ---: | --- |
-| Printed base | 1 | Two locating pockets per side and optional 4.4 mm bench fixing holes. |
-| Printed cheek | 2 | Drops into the base at its two locating tabs. |
+| Printed base | 1 | Curved end profiles, two locating pockets per side, open relief webs, and optional 4.4 mm bench fixing holes. |
+| Printed cheek | 2 | Curved truss side plate with axle saddles and two locating tabs. |
 | Printed roller | 2 | 107 mm long, 35 mm outside diameter, bearing pockets at both ends. |
 | Standard 608 bearings | 4 | 8 × 22 × 7 mm. |
 | Straight 8 mm axle, roughly 140 mm long | 2 | Use a smooth 8 mm bearing journal and compatible retainers at the ends. |
@@ -36,10 +36,10 @@ The digital checks use nominal 608 bearing and 8 mm shaft envelopes. Spool track
 
 | STL | Copies | Print dimensions |
 | --- | ---: | --- |
-| `base.stl` | 1 | 146 × 134 × 13.99 |
-| `cheek.stl` | 2 | 112 × 40 × 8 |
+| `base.stl` | 1 | 146 × 134 × 14.02 |
+| `cheek.stl` | 2 | 106 × 41.1 × 8 |
 | `roller.stl` | 2 | 35 × 35 × 107 |
 
 All 3 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 18 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 2 plates. Its reference estimate for all shown copies is **5 h 42 min and 198 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 2 plates. Its reference estimate for all shown copies is **5 h 32 min and 183 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.

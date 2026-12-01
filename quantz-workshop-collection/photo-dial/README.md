@@ -4,7 +4,7 @@
 
 *CAD assembly illustration. Physical testing is pending.*
 
-A hand-turned **122 mm indexed photo platform** for small parts and product close-ups. It combines a engraved dial with 24 major marks, 48 intermediate marks, concentric reference grooves and a scalloped grip, a hollow pedestal around a 608 bearing, three repositionable fixture clamps, and two rear support blocks for a sweep card. Base footprint is **142 × 159 mm**. A fixed engraved pointer sits just ahead of the dial.
+A hand-turned **122 mm-class indexed photo platform** for small parts and product close-ups. It combines a engraved dial with 24 major marks, 48 intermediate marks, segmented concentric registration grooves and a softly scalloped rim, a hollow pedestal around a 608 bearing, three repositionable fixture clamps, and two rear support blocks for a sweep card. The open ribbed base clears the table perimeter and carries four mounting points. Its assembled footprint, including the two rear supports, is about **136 × 154 mm**. A fixed engraved pointer sits just ahead of the dial.
 
 ## Parts and hardware
 
@@ -12,7 +12,7 @@ A hand-turned **122 mm indexed photo platform** for small parts and product clos
 | --- | ---: | --- |
 | Printed base and dial | 1 each | The base holds the bearing and the rear sweep supports. |
 | Printed axle spacer | 2 | Separate the rotating assembly from the outer race and bearing shield. |
-| Printed prop clamp | 3 | Slotted adjustment with an upright edge. |
+| Printed prop clamp | 3 | Slotted, rounded shoe with a swept upright and three grip dimples. |
 | Printed sweep support | 2 | 2.4 mm card slot. |
 | 608 bearing | 1 | 8 × 22 × 7 mm. |
 | M8 × 20 low-profile button head bolt and M8 jam nut | 1 each | Bolt head up to about 15.5 mm wide and 4.4 mm tall. Use a jam nut about 4 mm tall. |
@@ -38,12 +38,12 @@ The digital checks include the nominal bearing and shaft fits, and clearance bet
 
 | STL | Copies | Print dimensions |
 | --- | ---: | --- |
-| `base.stl` | 1 | 142 × 159 × 16 |
-| `dial.stl` | 1 | 121.96 × 121.96 × 8 |
+| `base.stl` | 1 | 136 × 150 × 16 |
+| `dial.stl` | 1 | 121.89 × 121.89 × 8 |
 | `axle-spacer.stl` | 2 | 12 × 12 × 2.6 |
-| `prop-clamp.stl` | 3 | 35 × 15 × 13.89 |
-| `sweep-support.stl` | 2 | 34 × 26 × 22.9 |
+| `prop-clamp.stl` | 3 | 35 × 15 × 14.85 |
+| `sweep-support.stl` | 2 | 34 × 26 × 22.91 |
 
 All 5 distinct STL meshes passed single-solid, winding and manifold checks. The assembly and nominal hardware clearance checks covered 38 pairs. The released A1 mini project was reopened and sliced in Bambu Studio, and the same meshes were sliced on the P1S 0.4 mm profile. Both completed with supports off.
 
-The A1 mini project has 2 plates. Its reference estimate for all shown copies is **4 h 17 min and 137 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
+The A1 mini project has 2 plates. Its reference estimate for all shown copies is **3 h 44 min and 110 g of PLA**. Time, mass, fit and surface finish can vary with the printer, settings and material.
