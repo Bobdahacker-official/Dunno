@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-OpenFrame-350-Print-Pack.zip) · [A1 mini 3MF](Quantz-OpenFrame-350-A1-mini.3mf) · [P1S 3MF](Quantz-OpenFrame-350-P1S.3mf)
 
-![Quantz OpenFrame 350 illustrated assembly](CAD.jpg)
+![Quantz OpenFrame 350, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The stationary bed and four Z drives, with a completed gantry, electronics and side accessories. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 Stationary 350 mm bed and a flying CoreXY gantry with four belted Z drives. The wide accessory wing carries a service tray, tool panel, peg mount and M3 adapter plate. Build and tune it with one toolhead using the standard Voron 2.4 motion system.
 

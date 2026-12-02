@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-Box-250-Service-Print-Pack.zip) · [A1 mini 3MF](Quantz-Box-250-Service-A1-mini.3mf) · [P1S 3MF](Quantz-Box-250-Service-P1S.3mf)
 
-![Quantz Box 250 Service illustrated assembly](CAD.jpg)
+![Quantz Box 250 Service, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The Trident-based enclosure with the three-point bed, controls, cable carrier and external filament supply in place. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 Fixed CoreXY gantry, three-point motorised Z bed, pull-open service door, front instrument fascia, LED and camera mounts, rear cable pass-through and one 120 mm fan opening. The base accepts a bare or lightly trimmed Trident 250, with the spool externally mounted.
 

@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-OpenFrame-120-Print-Pack.zip) · [A1 mini 3MF](Quantz-OpenFrame-120-A1-mini.3mf) · [P1S 3MF](Quantz-OpenFrame-120-P1S.3mf)
 
-![Quantz OpenFrame 120 illustrated assembly](CAD.jpg)
+![Quantz OpenFrame 120, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The compact machine with its electronics, camera, filament reel and side service tray. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 The smallest open Quantz build. Side service tray, 1/4–20 camera mounting point, cable comb, alloy deck and adjustable accessory rail. Put the spool and optional factory enclosure hardware outside the reserved machine area.
 

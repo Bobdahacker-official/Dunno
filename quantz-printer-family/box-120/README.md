@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-Box-120-DIY-Print-Pack.zip) · [A1 mini 3MF](Quantz-Box-120-DIY-A1-mini.3mf) · [P1S 3MF](Quantz-Box-120-DIY-P1S.3mf)
 
-![Quantz Box 120 DIY illustrated assembly](CAD.jpg)
+![Quantz Box 120 DIY, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The original black enclosure with glazing, a fitted touchscreen, internal motion hardware and an external filament reel. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 Preserves the original 332 mm front frame, four-part chamfered glazed door, recessed front and rear Quantz wordmarks, vertical screen column, rotary opening and USB pass-through. A deeper base and removable crown add room for a documented 120 mm CoreXY donor. Two rear M3 slot-grid carriers and a crosswise M3 adapter rail let you position a USB hub, switch breakout or other low-voltage modules with M3 standoffs.
 

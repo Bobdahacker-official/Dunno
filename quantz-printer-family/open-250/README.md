@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-OpenFrame-250-Print-Pack.zip) · [A1 mini 3MF](Quantz-OpenFrame-250-A1-mini.3mf) · [P1S 3MF](Quantz-OpenFrame-250-P1S.3mf)
 
-![Quantz OpenFrame 250 illustrated assembly](CAD.jpg)
+![Quantz OpenFrame 250, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The moving bed, CoreXZ belt system, controller and external filament reel. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 Open CoreXZ build with a moving Y bed, alloy base and side mount plates. A slotted maintenance panel and indexed peg plate place tools outside the designated motion area. A rear comb keeps accessories separate from the donor harness.
 

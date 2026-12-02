@@ -2,9 +2,11 @@
 
 [Complete print and build pack](Quantz-Box-350-Max-Print-Pack.zip) · [A1 mini 3MF](Quantz-Box-350-Max-A1-mini.3mf) · [P1S 3MF](Quantz-Box-350-Max-P1S.3mf)
 
-![Quantz Box 350 Max illustrated assembly](CAD.jpg)
+![Quantz Box 350 Max, fully assembled](Full.jpg)
 
-*CAD illustration with glazing shown by its edges and a schematic view of the motion system. Use the bundled official STEP for the donor detail.*
+*The five-tool layout with individual feed lines, a fitted control panel and an external five-reel rack. CAD visualization of an example hardware configuration.*
+
+[Open the simpler CAD view](CAD.jpg)
 
 Flying gantry and fixed build plate. Five rear filament positions, independent feeds, separate tool docks on the documented StealthChanger door buffer, and added height for the 350 mm extrusion tophat. Two 120 mm rear fan openings and two external low-voltage electronics plates support monitoring, illumination and service.
 
