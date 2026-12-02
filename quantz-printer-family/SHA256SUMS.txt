@@ -1,0 +1,6 @@
+6fb02a60cecc38c47f10959319995ff3a6d4060f66d8fbf126d91bd93f836e60  ./box-120/Quantz-Box-120-DIY-Print-Pack.zip
+9847a1273acda1a8efccc2c11053a15aea3e7ade6cfc61b00a028621227ee2e8  ./box-250/Quantz-Box-250-Service-Print-Pack.zip
+d5c8ed0758c256cefd9442f756861a4b26c7fce961919b80acb1e934eb33939d  ./box-350/Quantz-Box-350-Max-Print-Pack.zip
+0d971ea88b3ec9c4e23995977b5be847e7a0b20bed2e0b5198c65799436108eb  ./open-120/Quantz-OpenFrame-120-Print-Pack.zip
+3026932dfdd0b9c020f22b077acdac70e57b6c00d1ed44027f5c23fe5e66f162  ./open-250/Quantz-OpenFrame-250-Print-Pack.zip
+9394b09ec8d71a886f300add74935787aa5fd04a721e389803ebe684e05b2d36  ./open-350/Quantz-OpenFrame-350-Print-Pack.zip
