@@ -1,10 +1,16 @@
 # Quantz Enclosed B1
 
-Revision 2 of the DIY CoreXY enclosure uses two continuous satin-gray aluminum wraps, a smoke-tinted door, a recessed landscape touchscreen and a direct-applied Quantz wordmark.
+Revision 3 of the DIY CoreXY enclosure pairs a satin control band and broad aluminum corners with a tall smoke-tinted door. The right-side Quantz wordmark and the recessed control panel sit above an inset base.
 
 ![Quantz Enclosed B1, front-right assembled studio rendering](Views/B1-Studio.jpg)
 
-[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Empty shell](Views/B1-Empty.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
+[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Default shell](Quantz-Enclosed-B1-Shell.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Empty shell](Views/B1-Empty.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
+
+## Optional top pieces
+
+The default assembly has the open aluminum collar. Download the [removable smoked top](Top-Options/Quantz-B1-Top-Lid.zip) with its own STEP, cut files, STL and A1 mini/P2S 3MFs. [View the lid fitted](Views/B1-Optional-Lid.jpg) · [Installation](TOP.md).
+
+The roof feeder docks are separate assemblies for [AMS](Top-Options/Quantz-B1-Dock-AMS.zip) and [AMS 2 Pro](Top-Options/Quantz-B1-Dock-AMS-2-Pro.zip). Each fastens to the frame outside the removable lid.
 
 ## Choose your feeder
 
@@ -24,8 +30,8 @@ All packs include the recessed screen model and clamps, Pi carrier, real V0.2r1 
 - **P1S and H2S:** [P1S PLA Mix](Profiles/Quantz-B1-P1S-PLA-Mix-Core.3mf) and [H2S PLA Mix](Profiles/Quantz-B1-H2S-PLA-Mix-Core.3mf).
 
 
-The common B1 chassis measures **362 × 438 × 438 mm** without a feeder. The motion platform is a **Voron V0.2r1** with a nominal 120 mm cube build volume. B1 STL parts are segmented for build plates down to the A1 mini. A compatible Klipper bridge and cutter setup are separate hardware for automatic filament changes.
+The common B1 chassis measures **362 × 434 × 438 mm** without a feeder. The motion platform is a **Voron V0.2r1** with a nominal 120 mm cube build volume. B1 STL parts are segmented for build plates down to the A1 mini. A compatible Klipper bridge and cutter setup are separate hardware for automatic filament changes.
 
-The reports record digital fit and slicing checks. Assembly renders show the supplied mounts together with example purchased hardware. Physical commissioning is pending.
+The reports record digital fit and slicing checks. Assembly renders show the supplied mounts and the Voron V0.2r1 Mini Stealthburner cowling from the pinned donor source, together with example purchased hardware. Physical commissioning is pending.
 
 [CAD verification](CAD-Verification.json) · [Slicer verification](Profiles-Verification.json)

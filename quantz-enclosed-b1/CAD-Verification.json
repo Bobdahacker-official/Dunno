@@ -45,13 +45,13 @@
       "components": 1
     },
     "door-handle": {
-      "triangles": 2016,
+      "triangles": 1488,
       "bounds_mm": [
-        92.0,
-        14.0,
-        11.0
+        96.0,
+        15.1,
+        8.7
       ],
-      "volume_cm3": 11.84,
+      "volume_cm3": 10.22,
       "watertight": true,
       "components": 1
     },
@@ -85,6 +85,17 @@
         15.5
       ],
       "volume_cm3": 25.89,
+      "watertight": true,
+      "components": 1
+    },
+    "lid-pull": {
+      "triangles": 2580,
+      "bounds_mm": [
+        72.0,
+        17.0,
+        13.0
+      ],
+      "volume_cm3": 10.86,
       "watertight": true,
       "components": 1
     },
@@ -224,34 +235,61 @@
   "variants": {
     "AMS": {
       "matched_centres": 38,
-      "clearance_checks": 61,
+      "clearance_checks": 64,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.87,
+      "right_wing_min_clearance_mm": 0.86,
       "physical_test": "pending"
     },
     "AMS-2-Pro": {
       "matched_centres": 38,
-      "clearance_checks": 61,
+      "clearance_checks": 64,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.87,
+      "right_wing_min_clearance_mm": 0.86,
       "physical_test": "pending"
     },
     "AMS-Lite": {
       "matched_centres": 30,
-      "clearance_checks": 57,
+      "clearance_checks": 55,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.87,
+      "right_wing_min_clearance_mm": 0.86,
+      "physical_test": "pending"
+    },
+    "Dock-AMS": {
+      "matched_centres": 8,
+      "clearance_checks": 14,
+      "fixture_points": 4,
+      "physical_test": "pending"
+    },
+    "Dock-AMS-2-Pro": {
+      "matched_centres": 8,
+      "clearance_checks": 14,
+      "fixture_points": 4,
       "physical_test": "pending"
     },
     "No-AMS": {
       "matched_centres": 30,
-      "clearance_checks": 61,
+      "clearance_checks": 59,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.87,
+      "right_wing_min_clearance_mm": 0.86,
+      "physical_test": "pending"
+    },
+    "Shell": {
+      "matched_centres": 28,
+      "clearance_checks": 49,
+      "door_nominal_sweep_degrees": 90,
+      "left_wing_min_clearance_mm": 1.0,
+      "right_wing_min_clearance_mm": 0.86,
+      "physical_test": "pending"
+    },
+    "Top-Lid": {
+      "matched_centres": 2,
+      "clearance_checks": 3,
+      "cap_locators": 4,
+      "fixture_points": 4,
       "physical_test": "pending"
     }
   },

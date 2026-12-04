@@ -13,15 +13,15 @@
       "fit-gauge": 1,
       "foot-pad": 4,
       "deck-locator": 4,
+      "door-handle": 1,
       "screen-retaining-rail": 2,
-      "side-quantz-insert": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "door-handle": 1,
-      "side-index-accent": 1
+      "side-index-accent": 1,
+      "side-quantz-insert": 1
     },
-    "triangles": 53524,
-    "estimate_g": 261.61,
+    "triangles": 52996,
+    "estimate_g": 261.15,
     "physical_test": "pending"
   },
   "P1S-PLA-Mix-Core": {
@@ -38,15 +38,15 @@
       "fit-gauge": 1,
       "foot-pad": 4,
       "deck-locator": 4,
+      "door-handle": 1,
       "screen-retaining-rail": 2,
-      "side-quantz-insert": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "door-handle": 1,
-      "side-index-accent": 1
+      "side-index-accent": 1,
+      "side-quantz-insert": 1
     },
-    "triangles": 53524,
-    "estimate_g": 253.88,
+    "triangles": 52996,
+    "estimate_g": 253.45,
     "physical_test": "pending"
   },
   "H2S-PLA-Mix-Core": {
@@ -65,13 +65,13 @@
       "cable-comb": 2,
       "foot-pad": 4,
       "deck-locator": 4,
-      "screen-retaining-rail": 2,
       "door-handle": 1,
+      "screen-retaining-rail": 2,
       "side-index-accent": 1,
       "side-quantz-insert": 1
     },
-    "triangles": 53524,
-    "estimate_g": 255.48,
+    "triangles": 52996,
+    "estimate_g": 255.03,
     "physical_test": "pending"
   },
   "P2S-Charcoal-Core": {
@@ -86,15 +86,15 @@
       "pi-4-carrier": 1,
       "fit-gauge": 1,
       "foot-pad": 4,
-      "screen-retaining-rail": 2,
       "door-handle": 1,
+      "screen-retaining-rail": 2,
+      "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "deck-locator": 4,
-      "side-index-accent": 1
+      "deck-locator": 4
     },
-    "triangles": 50856,
-    "estimate_g": 256.51,
+    "triangles": 50328,
+    "estimate_g": 256.07,
     "physical_test": "pending"
   },
   "P2S-Jade-White-Logo": {
@@ -126,11 +126,11 @@
       "fit-gauge": 1,
       "side-index-accent": 1,
       "cable-comb": 2,
-      "screen-retaining-rail": 2,
-      "door-handle": 1
+      "door-handle": 1,
+      "screen-retaining-rail": 2
     },
-    "triangles": 47504,
-    "estimate_g": 220.54,
+    "triangles": 46976,
+    "estimate_g": 220.1,
     "physical_test": "pending"
   },
   "A1-mini-Jade-White-Logo": {
@@ -195,16 +195,16 @@
       "pi-4-carrier": 1,
       "fit-gauge": 1,
       "foot-pad": 4,
-      "screen-retaining-rail": 2,
       "door-handle": 1,
+      "screen-retaining-rail": 2,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
       "deck-locator": 4,
       "side-quantz-insert": 1
     },
-    "triangles": 53524,
-    "estimate_g": 229.12,
+    "triangles": 52996,
+    "estimate_g": 228.73,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Core": {
@@ -219,16 +219,16 @@
       "pi-4-carrier": 1,
       "fit-gauge": 1,
       "foot-pad": 4,
-      "screen-retaining-rail": 2,
       "door-handle": 1,
+      "screen-retaining-rail": 2,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
       "deck-locator": 4,
       "side-quantz-insert": 1
     },
-    "triangles": 53524,
-    "estimate_g": 229.24,
+    "triangles": 52996,
+    "estimate_g": 228.64,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Accent": {
@@ -304,6 +304,34 @@
     },
     "triangles": 9736,
     "estimate_g": 56.98,
+    "physical_test": "pending"
+  },
+  "P2S-Top-Lid-PETG-Gray": {
+    "file": "Quantz-B1-P2S-Top-Lid-PETG-Gray.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "lid-pull": 1
+    },
+    "triangles": 2580,
+    "estimate_g": 6.71,
+    "physical_test": "pending"
+  },
+  "A1-mini-Top-Lid-PETG-Gray": {
+    "file": "Quantz-B1-A1-mini-Top-Lid-PETG-Gray.3mf",
+    "printer": "A1-mini",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "lid-pull": 1
+    },
+    "triangles": 2580,
+    "estimate_g": 6.71,
     "physical_test": "pending"
   },
   "P2S-V0-Motor-Mounts-ABS-Green": {
