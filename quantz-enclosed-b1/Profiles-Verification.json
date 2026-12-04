@@ -11,17 +11,17 @@
       "screen-bezel": 1,
       "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "foot-pad": 4,
-      "deck-locator": 4,
       "door-handle": 1,
+      "foot-pad": 4,
       "screen-retaining-rail": 2,
+      "side-quantz-insert": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "side-index-accent": 1,
-      "side-quantz-insert": 1
+      "deck-locator": 4,
+      "side-index-accent": 1
     },
-    "triangles": 52996,
-    "estimate_g": 261.15,
+    "triangles": 54320,
+    "estimate_g": 265.11,
     "physical_test": "pending"
   },
   "P1S-PLA-Mix-Core": {
@@ -36,17 +36,17 @@
       "screen-bezel": 1,
       "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "foot-pad": 4,
-      "deck-locator": 4,
       "door-handle": 1,
+      "foot-pad": 4,
       "screen-retaining-rail": 2,
+      "side-quantz-insert": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "side-index-accent": 1,
-      "side-quantz-insert": 1
+      "deck-locator": 4,
+      "side-index-accent": 1
     },
-    "triangles": 52996,
-    "estimate_g": 253.45,
+    "triangles": 54320,
+    "estimate_g": 257.29,
     "physical_test": "pending"
   },
   "H2S-PLA-Mix-Core": {
@@ -63,15 +63,15 @@
       "pi-4-carrier": 1,
       "fit-gauge": 1,
       "cable-comb": 2,
+      "door-handle": 1,
       "foot-pad": 4,
       "deck-locator": 4,
-      "door-handle": 1,
       "screen-retaining-rail": 2,
       "side-index-accent": 1,
       "side-quantz-insert": 1
     },
-    "triangles": 52996,
-    "estimate_g": 255.03,
+    "triangles": 54320,
+    "estimate_g": 259.39,
     "physical_test": "pending"
   },
   "P2S-Charcoal-Core": {
@@ -85,16 +85,16 @@
       "screen-bezel": 1,
       "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "foot-pad": 4,
       "door-handle": 1,
+      "foot-pad": 4,
       "screen-retaining-rail": 2,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
       "deck-locator": 4
     },
-    "triangles": 50328,
-    "estimate_g": 256.07,
+    "triangles": 51652,
+    "estimate_g": 260.36,
     "physical_test": "pending"
   },
   "P2S-Jade-White-Logo": {
@@ -122,15 +122,15 @@
       "screen-bezel": 1,
       "deck-locator": 4,
       "pi-4-carrier": 1,
+      "door-handle": 1,
       "foot-pad": 4,
       "fit-gauge": 1,
       "side-index-accent": 1,
       "cable-comb": 2,
-      "door-handle": 1,
       "screen-retaining-rail": 2
     },
-    "triangles": 46976,
-    "estimate_g": 220.1,
+    "triangles": 48300,
+    "estimate_g": 224.04,
     "physical_test": "pending"
   },
   "A1-mini-Jade-White-Logo": {
@@ -194,17 +194,17 @@
       "screen-bezel": 1,
       "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "foot-pad": 4,
       "door-handle": 1,
+      "foot-pad": 4,
       "screen-retaining-rail": 2,
+      "side-quantz-insert": 1,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "deck-locator": 4,
-      "side-quantz-insert": 1
+      "deck-locator": 4
     },
-    "triangles": 52996,
-    "estimate_g": 228.73,
+    "triangles": 54320,
+    "estimate_g": 232.55,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Core": {
@@ -218,17 +218,17 @@
       "screen-bezel": 1,
       "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "foot-pad": 4,
       "door-handle": 1,
+      "foot-pad": 4,
       "screen-retaining-rail": 2,
+      "side-quantz-insert": 1,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
       "cable-comb": 2,
-      "deck-locator": 4,
-      "side-quantz-insert": 1
+      "deck-locator": 4
     },
-    "triangles": 52996,
-    "estimate_g": 228.64,
+    "triangles": 54320,
+    "estimate_g": 231.3,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Accent": {

@@ -1,6 +1,8 @@
 # Quantz Enclosed B1 exterior design
 
-Revision 3 uses a low graphite base, a broad aluminum front corner, a satin upper band and a large smoked viewing field. The touchscreen sits to the right in its own recessed border. A coved pull sits along the right edge of the glazing, and the Jade White Quantz wordmark is applied to the aluminum flank.
+Revision 4 uses matching graphite panels and a Charcoal front. The control band and smoked glazing share the same face plane, divided by a 3 mm seam. The recessed pull sits in the right edge of the door and fastens from behind. Its 72 mm finger opening has an undercut lip and a smooth face-down print surface. The opaque door mask hides the hinge fasteners and keeps the wider glazing field clear.
+
+The render uses an aluminum surface with broad reflections, a smoked glazing material and a neutral studio floor. The product views use the fabricated panel geometry and the printed parts. The screen UI and purchased electronics are shown as assembly references.
 
 ## Reference review
 
@@ -8,7 +10,7 @@ The review used all of the supplied product and workshop images, 69 targeted Exa
 
 | Reference | Applied to the B1 |
 | --- | --- |
-| P2S straight-on and front-right images | Use the top, sides and door as three clear surfaces. The right-aligned display and 24 mm rolled front corners give the B1 its own proportions. [Official P2S product images](https://bambulab.com/en-us/p2s) |
+| P2S straight-on and front-right images | Use the formed sides and dark front as two continuous surfaces. The right-aligned display and 24 mm rolled front corners give the B1 its own proportions. [Official P2S product images](https://bambulab.com/en-us/p2s) |
 | H2S and H2C frames and screen close-up | Keep the screen in a recessed dark opening, with space behind it for the actual module and connectors. Extend the single smoked door almost to the plinth. [H2S](https://bambulab.com/en-us/h2s) · [H2C](https://bambulab.com/en-us/h2c) |
 | H3C and the AMS product images | Treat the smoked lid and raised feeder as separate units. The removable lid seats against a silicone gasket. The feeder dock bolts directly to the frame outside the lid footprint. [H3C](https://bambulab.com/en-us/h3c) · [AMS 2 Pro](https://us.store.bambulab.com/products/ams-2-pro) |
 | Workshop row and black Quantz reference | Use a dark mounting border to hide glazing attachments. Keep the full-width aluminum sides calm and leave cable access at the rear. The large viewing field exposes the toolhead and bed. [Prusa CORE One+ serviceable steel enclosure](https://www.prusa3d.com/p/3d-printers/for-makers/prusa-core-one/) |

@@ -45,13 +45,13 @@
       "components": 1
     },
     "door-handle": {
-      "triangles": 1488,
+      "triangles": 2812,
       "bounds_mm": [
-        96.0,
-        15.1,
-        8.7
+        106.0,
+        23.5,
+        12.95
       ],
-      "volume_cm3": 10.22,
+      "volume_cm3": 10.8,
       "watertight": true,
       "components": 1
     },
@@ -235,26 +235,29 @@
   "variants": {
     "AMS": {
       "matched_centres": 38,
-      "clearance_checks": 64,
+      "clearance_checks": 65,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.86,
+      "right_wing_min_clearance_mm": 0.89,
+      "pull_glazing_mesh_points": 2292,
       "physical_test": "pending"
     },
     "AMS-2-Pro": {
       "matched_centres": 38,
-      "clearance_checks": 64,
+      "clearance_checks": 65,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.86,
+      "right_wing_min_clearance_mm": 0.89,
+      "pull_glazing_mesh_points": 2292,
       "physical_test": "pending"
     },
     "AMS-Lite": {
       "matched_centres": 30,
-      "clearance_checks": 55,
+      "clearance_checks": 56,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.86,
+      "right_wing_min_clearance_mm": 0.89,
+      "pull_glazing_mesh_points": 2292,
       "physical_test": "pending"
     },
     "Dock-AMS": {
@@ -271,18 +274,20 @@
     },
     "No-AMS": {
       "matched_centres": 30,
-      "clearance_checks": 59,
+      "clearance_checks": 60,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.86,
+      "right_wing_min_clearance_mm": 0.89,
+      "pull_glazing_mesh_points": 2292,
       "physical_test": "pending"
     },
     "Shell": {
       "matched_centres": 28,
-      "clearance_checks": 49,
+      "clearance_checks": 50,
       "door_nominal_sweep_degrees": 90,
       "left_wing_min_clearance_mm": 1.0,
-      "right_wing_min_clearance_mm": 0.86,
+      "right_wing_min_clearance_mm": 0.89,
+      "pull_glazing_mesh_points": 2292,
       "physical_test": "pending"
     },
     "Top-Lid": {

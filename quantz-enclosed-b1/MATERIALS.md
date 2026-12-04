@@ -2,7 +2,7 @@
 
 | Filament | Color code | Intended use |
 | --- | --- | --- |
-| PLA Matte – Charcoal | 11101 · #000000 | Cool exterior pieces, bezel and pull handle. |
+| PLA Matte – Charcoal | 11101 · #000000 | Cool exterior pieces, bezel and recessed pull. |
 | PLA Basic – Jade White | 10100 · #FFFFFF | Separate 1 mm-thick wordmark lettering. |
 | PETG Basic – Gray | 30107 · #7F7E83 | Cool utility pieces, feeder kits and the separate top-cover pull. A PETG-only core project is included. |
 | ABS – Bambu Green | 40500 · #00AE42 | The internal service index, plus the optional donor motor mounts. An ABS-only core project is included. |

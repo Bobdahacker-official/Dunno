@@ -1,10 +1,10 @@
 # Quantz Enclosed B1
 
-Revision 3 of the DIY CoreXY enclosure pairs a satin control band and broad aluminum corners with a tall smoke-tinted door. The right-side Quantz wordmark and the recessed control panel sit above an inset base.
+Revision 4 of the DIY CoreXY enclosure pairs a graphite shell with a coplanar smoked door and dark control band. A recessed finger pull fastens from inside the door. The Quantz wordmark sits directly on the satin right side.
 
 ![Quantz Enclosed B1, front-right assembled studio rendering](Views/B1-Studio.jpg)
 
-[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Default shell](Quantz-Enclosed-B1-Shell.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Empty shell](Views/B1-Empty.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
+[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Default shell](Quantz-Enclosed-B1-Shell.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Empty shell](Views/B1-Empty.jpg) · [Recessed pull](Views/B1-Recessed-Pull.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
 
 ## Optional top pieces
 
