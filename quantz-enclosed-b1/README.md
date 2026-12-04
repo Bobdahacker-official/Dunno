@@ -4,7 +4,7 @@ Revision 2 of the DIY CoreXY enclosure uses two continuous satin-gray aluminum w
 
 ![Quantz Enclosed B1, front-right assembled studio rendering](Views/B1-Studio.jpg)
 
-[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
+[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Empty shell](Views/B1-Empty.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
 
 ## Choose your feeder
 
