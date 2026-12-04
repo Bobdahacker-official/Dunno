@@ -1,5 +1,7 @@
 # Quantz B1 one-piece display shell
 
+[**See the detailed model with a built-in print bed and toolhead**](Detailed/README.md).
+
 [Download the ready-to-print P2S file](Quantz-B1-Display-P2S.3mf)
 
 A hollow desk model with an open chamber and roof opening, a recessed screen detail, and the Quantz wordmark cut into the side. It stands 130.5 mm tall, measures 108 mm wide and 129 mm deep, and comes off the plate as one piece.
