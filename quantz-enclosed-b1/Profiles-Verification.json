@@ -1,0 +1,358 @@
+{
+  "P2S-PLA-Mix-Core": {
+    "file": "Quantz-B1-P2S-PLA-Mix-Core.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "plates": 3,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "lower-sill": 2,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "side-badge-carrier": 1,
+      "foot-pad": 4,
+      "side-index-accent": 1,
+      "door-handle": 1,
+      "deck-locator": 4,
+      "screen-retaining-rail": 2,
+      "side-quantz-insert": 1
+    },
+    "triangles": 79064,
+    "estimate_g": 561.61,
+    "physical_test": "pending"
+  },
+  "P1S-PLA-Mix-Core": {
+    "file": "Quantz-B1-P1S-PLA-Mix-Core.3mf",
+    "printer": "P1S",
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "plates": 3,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "side-badge-carrier": 1,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "screen-retaining-rail": 2,
+      "side-index-accent": 1,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "lower-sill": 2,
+      "foot-pad": 4,
+      "door-handle": 1,
+      "deck-locator": 4,
+      "side-quantz-insert": 1
+    },
+    "triangles": 79064,
+    "estimate_g": 544.69,
+    "physical_test": "pending"
+  },
+  "H2S-PLA-Mix-Core": {
+    "file": "Quantz-B1-H2S-PLA-Mix-Core.3mf",
+    "printer": "H2S",
+    "colors": [
+      "#000000",
+      "#FFFFFF"
+    ],
+    "plates": 2,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "side-badge-carrier": 1,
+      "lower-sill": 2,
+      "deck-locator": 4,
+      "side-index-accent": 1,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "foot-pad": 4,
+      "door-handle": 1,
+      "screen-retaining-rail": 2,
+      "side-quantz-insert": 1
+    },
+    "triangles": 79064,
+    "estimate_g": 545.4,
+    "physical_test": "pending"
+  },
+  "P2S-Charcoal-Core": {
+    "file": "Quantz-B1-P2S-Charcoal-Core.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#000000"
+    ],
+    "plates": 3,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "side-badge-carrier": 1,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "side-index-accent": 1,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "lower-sill": 2,
+      "foot-pad": 4,
+      "door-handle": 1,
+      "deck-locator": 4,
+      "screen-retaining-rail": 2
+    },
+    "triangles": 72280,
+    "estimate_g": 543.36,
+    "physical_test": "pending"
+  },
+  "P2S-Jade-White-Logo": {
+    "file": "Quantz-B1-P2S-Jade-White-Logo.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#FFFFFF"
+    ],
+    "plates": 1,
+    "parts": {
+      "side-quantz-insert": 1
+    },
+    "triangles": 6784,
+    "estimate_g": 8.44,
+    "physical_test": "pending"
+  },
+  "A1-mini-Charcoal-Core": {
+    "file": "Quantz-B1-A1-mini-Charcoal-Core.3mf",
+    "printer": "A1-mini",
+    "colors": [
+      "#000000"
+    ],
+    "plates": 4,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "pi-4-carrier": 1,
+      "foot-pad": 4,
+      "deck-locator": 4,
+      "screen-retaining-rail": 2,
+      "side-index-accent": 1,
+      "screen-bezel": 1,
+      "door-handle": 1,
+      "side-badge-carrier": 1,
+      "lower-sill": 2,
+      "fit-gauge": 1,
+      "cable-comb": 2
+    },
+    "triangles": 68928,
+    "estimate_g": 497.99,
+    "physical_test": "pending"
+  },
+  "A1-mini-Jade-White-Logo": {
+    "file": "Quantz-B1-A1-mini-Jade-White-Logo.3mf",
+    "printer": "A1-mini",
+    "colors": [
+      "#FFFFFF"
+    ],
+    "plates": 1,
+    "parts": {
+      "side-quantz-insert": 1
+    },
+    "triangles": 6784,
+    "estimate_g": 8.53,
+    "physical_test": "pending"
+  },
+  "A1-mini-Charcoal-Fan": {
+    "file": "Quantz-B1-A1-mini-Charcoal-Fan.3mf",
+    "printer": "A1-mini",
+    "colors": [
+      "#000000"
+    ],
+    "plates": 1,
+    "parts": {
+      "fan-120-bezel": 1
+    },
+    "triangles": 3352,
+    "estimate_g": 28.85,
+    "physical_test": "pending"
+  },
+  "A1-mini-Gray-Feed-Options": {
+    "file": "Quantz-B1-A1-mini-Gray-Feed-Options.3mf",
+    "printer": "A1-mini",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 4,
+    "parts": {
+      "solo-608-upright": 2,
+      "lite-stand-keeper": 4,
+      "solo-axle-collar": 2,
+      "pro-dock-stop": 4,
+      "ams-dock-stop": 4,
+      "ams-feed": 1,
+      "pro-feed": 1,
+      "lite-feed": 1,
+      "single-feed": 1
+    },
+    "triangles": 40860,
+    "estimate_g": 312.62,
+    "physical_test": "pending"
+  },
+  "P2S-PETG-Gray-Core": {
+    "file": "Quantz-B1-P2S-PETG-Gray-Core.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 3,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "side-badge-carrier": 1,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "side-index-accent": 1,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "lower-sill": 2,
+      "foot-pad": 4,
+      "door-handle": 1,
+      "side-quantz-insert": 1,
+      "deck-locator": 4,
+      "screen-retaining-rail": 2
+    },
+    "triangles": 79064,
+    "estimate_g": 492.46,
+    "physical_test": "pending"
+  },
+  "P2S-ABS-Green-Core": {
+    "file": "Quantz-B1-P2S-ABS-Green-Core.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#00AE42"
+    ],
+    "plates": 3,
+    "parts": {
+      "corner-spine-right": 3,
+      "corner-spine": 3,
+      "screen-bezel": 1,
+      "side-badge-carrier": 1,
+      "fit-gauge": 1,
+      "cable-comb": 2,
+      "side-index-accent": 1,
+      "fan-120-bezel": 1,
+      "pi-4-carrier": 1,
+      "lower-sill": 2,
+      "foot-pad": 4,
+      "door-handle": 1,
+      "side-quantz-insert": 1,
+      "deck-locator": 4,
+      "screen-retaining-rail": 2
+    },
+    "triangles": 79064,
+    "estimate_g": 499.68,
+    "physical_test": "pending"
+  },
+  "P2S-ABS-Green-Accent": {
+    "file": "Quantz-B1-P2S-ABS-Green-Accent.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#00AE42"
+    ],
+    "plates": 1,
+    "parts": {
+      "side-index-accent": 1
+    },
+    "triangles": 1036,
+    "estimate_g": 1.34,
+    "physical_test": "pending"
+  },
+  "P2S-No-AMS-PETG-Gray": {
+    "file": "Quantz-B1-P2S-No-AMS-PETG-Gray.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "solo-608-upright": 2,
+      "single-feed": 1,
+      "solo-axle-collar": 2
+    },
+    "triangles": 10064,
+    "estimate_g": 118.26,
+    "physical_test": "pending"
+  },
+  "P2S-AMS-Lite-PETG-Gray": {
+    "file": "Quantz-B1-P2S-AMS-Lite-PETG-Gray.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "lite-feed": 1,
+      "lite-stand-keeper": 4
+    },
+    "triangles": 11616,
+    "estimate_g": 83.1,
+    "physical_test": "pending"
+  },
+  "P2S-AMS-PETG-Gray": {
+    "file": "Quantz-B1-P2S-AMS-PETG-Gray.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "ams-feed": 1,
+      "ams-dock-stop": 4
+    },
+    "triangles": 9444,
+    "estimate_g": 57.06,
+    "physical_test": "pending"
+  },
+  "P2S-AMS-2-Pro-PETG-Gray": {
+    "file": "Quantz-B1-P2S-AMS-2-Pro-PETG-Gray.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#7F7E83"
+    ],
+    "plates": 1,
+    "parts": {
+      "pro-feed": 1,
+      "pro-dock-stop": 4
+    },
+    "triangles": 9736,
+    "estimate_g": 56.98,
+    "physical_test": "pending"
+  },
+  "P2S-V0-Motor-Mounts-ABS-Green": {
+    "file": "Quantz-B1-P2S-V0-Motor-Mounts-ABS-Green.3mf",
+    "printer": "P2S",
+    "colors": [
+      "#00AE42"
+    ],
+    "plates": 1,
+    "parts": {
+      "B_Drive_Frame_Lower_x1": 1,
+      "A_Drive_Frame_Lower_x1": 1,
+      "B_Drive_Frame_Upper_x1": 1,
+      "A_Drive_Frame_Upper_x1": 1,
+      "[a]_MiniSB_Motor_Plate_x1": 1,
+      "[a]_B_Drive_Tensioner_x1": 1,
+      "[a]_A_Drive_Tensioner_x1": 1,
+      "[a]_Z_Motor_Mount_x1": 1
+    },
+    "triangles": 194928,
+    "estimate_g": 103.72,
+    "physical_test": "pending"
+  }
+}
