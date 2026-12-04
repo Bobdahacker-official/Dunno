@@ -1,6 +1,6 @@
 # Build the Quantz Enclosed B1
 
-The B1 is a **362 × 432 × 438 mm cabinet** before the filament system and its rack. Its motion platform is the Voron V0.2r1, with a nominal **120 × 120 × 120 mm** build volume. Start with the donor's rail, bed, hotend, stepper, control and power hardware.
+The B1 is a **362 × 438 × 438 mm cabinet** before the filament system and its rack. Its motion platform is the Voron V0.2r1, with a nominal **120 × 120 × 120 mm** build volume. Start with the donor's rail, bed, hotend, stepper, control and power hardware.
 
 The fit envelope in Layout.json is X 54–308, Y 31–396 and Z 44–406 mm, with Y=0 towards the front. Use the V0.2r1 without the large optional extrusion tophat or external spool bracket. Measure the actual harness and moving parts before cutting stock. The published Bambu 3MFs fabricate the B1 parts.
 
@@ -8,9 +8,10 @@ The fit envelope in Layout.json is X 54–308, Y 31–396 and Z 44–406 mm, wit
 
 1. Square the 2020 frame. Use metal corner brackets and M5 T-nuts. Install the braces and the aluminum deck first. Hardware.csv lists lengths and sheet dimensions.
 2. Assemble the motion core using the [official V0.2r1 manual and firmware](https://github.com/VoronDesign/Voron-0/tree/a0d5d1bc91d1b3bc0af6109384d8704f2bf97d10) and the [LDO V0.2-S1 Rev.A+ BOM](https://docs.ldomotors.com/en/voron/voron02/BOM/RevA%2B). Install the complete donor with its bed, temperature protection and electronics. Secure the actual feet to the deck with metal straps. The independent printed stops locate the core without changing pulley alignment.
-3. Dry-fit the 3 mm side skins, 2 mm front and rear metal fascias, and the four feet. Use the DXF files in millimetres to cut the side and roof panels. Give each stack of three curved front covers a nominal 0.5 mm seam. Use metal spacers where needed between the cover and upright.
-4. Cut the 4 mm tinted polycarbonate door from the template. It includes a 17 × 18 mm hinge leaf pitch and 74 mm handle pitch. Select two offset metal hinges to match or use a fitted metal adapter leaf. Fit a catch and protective washers. An optional Charcoal perimeter mask hides the seal around the door.
-5. Bolt the badge carrier to the right side. Seat the Jade White insert with thin adhesive. The rendering shows Charcoal on top of the raised lettering, which you can apply with a top-layer color swap or finish by hand. Attach the separate Bambu Green index strip below the badge.
+3. Have the two 1.5 mm aluminum side wraps formed to the STEP file. Each has a 90° front bend, a 14.5 mm inside radius and a 408 mm finished height. The flat DXFs show the two bend tangents. Keep the aluminum fasteners behind the visual face. Use M4 captive studs secured to the inside of the wrap near Y=24 and Y=406, with short metal bridge brackets to the 2020 uprights. Dry-fit the brackets and select stud length and reinforcement with the fabricator. Mount the side roof infills, the removable rear sheet, inset front plinth and the metal jamb. Fit a thin compressed gasket between the jamb and glazing in the closed position. The door, fascia and right wing share the same 1 mm nominal side reveal.
+4. Cut the 4 mm smoked polycarbonate door and the opaque vinyl mask with the supplied 1:1 files. Use a compatible pair of offset metal hinges or fit metal adapter leaves to the 17 × 18 mm door pitch and the 10 × 18 mm pitch on the fixed hinge backing plate. The nominal hinge axis in the layout is X 37.8, Y −0.75 mm and the hinge stations are Z 91 and 262 mm. Through-bolt the hinge backing plate to the frame with a metal angle. Choose black low-profile fasteners, isolating washers and a metal catch. The printed pull takes two M4 heat-set inserts on 74 mm centres. Mount the slim feet in the underside T-slots and cover the counterbores with the 4.5 mm neoprene pads. Check the insert outside diameter against the 5.55 mm pilot before installing it. Fit the glazing seal and dry-run the fully assembled door.
+5. Transfer the six 1 mm-thick printed Jade White letters to the dry right-hand face with low-tack transfer tape and a compatible thin adhesive, or cut the included SVG from Jade White vinyl. Centre the wordmark at Y 177, Z 216 mm. The Green index mounts inside the rear service panel.
+6. Use the 2 mm roof infill pieces as dark reveal trims. Fit the aluminum front and side support strips and a thin weather seal below the glazing. Roof feeder loads go straight into the 2020 frame through metal sleeves.
 
 ## Recessed 5-inch screen
 
@@ -18,8 +19,8 @@ The bezel fits the **Raspberry Pi Touch Display 2, 5-inch** in landscape. The mo
 
 1. Print the bezel face down. Check the actual screen before fitting inserts. Use four M3 heat-set inserts with about 3.85–4.0 mm outside diameter and no more than 4.5 mm length. Test your insert in the included gauge.
 2. Put the module in from the back. Use thin silicone shims at the perimeter if needed. Tighten the side clamps against the module's outer housing with minimal load and keep their pressure off the active lens. The retainer pattern is 150 × 72 mm. Rotate the second retainer so both ledges face inward and keep the middle of the back open for the power and DSI connectors.
-3. Pass the rear section through the 158.4 × 102.3 mm fascia opening. Four M3 flange screws match the 108 × 106.6 mm pattern in the cut file.
-4. Mount the **Raspberry Pi 4B** in the front-right service strip with standoffs at the 58 × 49 mm board pattern. Route its correctly specified DSI and power leads through stationary space clear of the door and gantry. Use the Pi's official installation instructions and your preferred KlipperScreen interface. The screen in the visualization is an example.
+3. Fit the bezel from behind the 141.2 × 89.2 mm fascia opening. Use four compatible M3 blind studs on the back of the fascia at a 108 × 106.6 mm pitch. Those points are in Layout.json. Specify a surface-preserving captive-stud attachment with the metal fabricator. Check the bezel lip sits flat against the back of the fascia.
+4. Mount the **Raspberry Pi 4B** on the removable front-right bridge plate. Attach the plate to the front upright with a metal angle. Fit standoffs at the 58 × 49 mm board pattern. Route its correctly specified DSI and power leads through stationary space clear of the door and gantry. Use the Pi's official installation instructions and your preferred KlipperScreen interface. The screen in the visualization is an example.
 
 [Official Touch Display 2 product brief](https://www.raspberrypi.com/products/touch-display-2/) · [Display setup](https://www.raspberrypi.com/documentation/accessories/touch-display-2.html) · [Pi 4B mechanical drawing](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf)
 
@@ -37,6 +38,6 @@ The motor mounts are real upstream V0.2r1 STLs with corresponding source and GPL
 
 ## Before first movement
 
-With power disconnected, verify the rotated screen and ribbon cable clearance, gantry and door sweep, full bed travel, pulley heights, stops and the lid mounting. Follow the donor [startup guide](https://docs.vorondesign.com/build/startup/) and the board and heater manufacturers' own instructions. Fit metal anchors and sleeve spacers where a roof attachment passes through glazing. The weight of a loaded feeder transfers to the metal frame. Keep the enclosure trim out of heated and moving hardware.
+With power disconnected, verify the screen and ribbon cable clearance, gantry and door sweep, full bed travel, pulley heights, stops and the lid mounting. Follow the donor [startup guide](https://docs.vorondesign.com/build/startup/) and the board and heater manufacturers' own instructions. Fit metal anchors and sleeve spacers where a roof attachment passes through glazing. The weight of a loaded feeder transfers to the metal frame. Keep the enclosure trim out of heated and moving hardware.
 
-Mesh, fastener centre, nominal envelope and sliced plate checks passed. The B1 has yet to undergo a physical build, fit test or thermal and motion commissioning.
+Mesh, fastener centre, nominal glazing sweep, motion envelope and sliced plate checks passed. The B1 has yet to undergo a physical build, fit test or thermal and motion commissioning.

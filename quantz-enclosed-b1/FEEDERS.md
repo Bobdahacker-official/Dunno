@@ -11,7 +11,7 @@ Choose a build version for the B1. The Bambu 3MFs are for the **printer that mak
 
 ## Physical setup
 
-- **No AMS.** Fit the 608s to the bearing plates and bolt the carriers to the stock roof supports. Install the reel with its compatible hub adapters so the flanges cannot rub during travel.
+- **No AMS.** Fit the 608s to the bearing plates and bolt the carriers to the horizontal rails on the separate rear bench rack. Use a stable bench and secure the rear deck with the four mounting holes. Allow about 260 mm behind the cabinet for the rack and line bend. Install the reel with its compatible hub adapters so the flanges cannot rub during travel.
 - **AMS Lite.** Set the factory stand on the measured metal tray. Slide the keepers to the actual factory feet and then drill the stand pattern. The printed parts accommodate the stand position independently of the reel diameter. Keep the tubes outside the door sweep.
 - **Original and Pro.** Use metal sleeves through the four variant-specific Ø9.2 roof holes. The sleeves bear on the metal frame so the shelf sits above the glazing. Use the metal roof tray for all weight and independent frame restraints where needed. Adjust the printed stops against the actual housing. Check lid swing and rear plug and tube clearance before locking the stops.
 

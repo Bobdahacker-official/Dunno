@@ -6,26 +6,22 @@
       "#000000",
       "#FFFFFF"
     ],
-    "plates": 3,
+    "plates": 2,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
-      "lower-sill": 2,
-      "fit-gauge": 1,
-      "cable-comb": 2,
-      "fan-120-bezel": 1,
       "pi-4-carrier": 1,
-      "side-badge-carrier": 1,
+      "fit-gauge": 1,
       "foot-pad": 4,
-      "side-index-accent": 1,
-      "door-handle": 1,
       "deck-locator": 4,
       "screen-retaining-rail": 2,
-      "side-quantz-insert": 1
+      "side-quantz-insert": 1,
+      "fan-120-bezel": 1,
+      "cable-comb": 2,
+      "door-handle": 1,
+      "side-index-accent": 1
     },
-    "triangles": 79064,
-    "estimate_g": 561.61,
+    "triangles": 53524,
+    "estimate_g": 261.61,
     "physical_test": "pending"
   },
   "P1S-PLA-Mix-Core": {
@@ -35,26 +31,22 @@
       "#000000",
       "#FFFFFF"
     ],
-    "plates": 3,
+    "plates": 2,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
-      "side-badge-carrier": 1,
-      "fit-gauge": 1,
-      "cable-comb": 2,
-      "screen-retaining-rail": 2,
-      "side-index-accent": 1,
-      "fan-120-bezel": 1,
       "pi-4-carrier": 1,
-      "lower-sill": 2,
+      "fit-gauge": 1,
       "foot-pad": 4,
-      "door-handle": 1,
       "deck-locator": 4,
-      "side-quantz-insert": 1
+      "screen-retaining-rail": 2,
+      "side-quantz-insert": 1,
+      "fan-120-bezel": 1,
+      "cable-comb": 2,
+      "door-handle": 1,
+      "side-index-accent": 1
     },
-    "triangles": 79064,
-    "estimate_g": 544.69,
+    "triangles": 53524,
+    "estimate_g": 253.88,
     "physical_test": "pending"
   },
   "H2S-PLA-Mix-Core": {
@@ -64,26 +56,22 @@
       "#000000",
       "#FFFFFF"
     ],
-    "plates": 2,
+    "plates": 1,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
       "fan-120-bezel": 1,
       "pi-4-carrier": 1,
-      "side-badge-carrier": 1,
-      "lower-sill": 2,
-      "deck-locator": 4,
-      "side-index-accent": 1,
       "fit-gauge": 1,
       "cable-comb": 2,
       "foot-pad": 4,
-      "door-handle": 1,
+      "deck-locator": 4,
       "screen-retaining-rail": 2,
+      "door-handle": 1,
+      "side-index-accent": 1,
       "side-quantz-insert": 1
     },
-    "triangles": 79064,
-    "estimate_g": 545.4,
+    "triangles": 53524,
+    "estimate_g": 255.48,
     "physical_test": "pending"
   },
   "P2S-Charcoal-Core": {
@@ -92,25 +80,21 @@
     "colors": [
       "#000000"
     ],
-    "plates": 3,
+    "plates": 2,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
-      "side-badge-carrier": 1,
-      "fit-gauge": 1,
-      "cable-comb": 2,
-      "side-index-accent": 1,
-      "fan-120-bezel": 1,
       "pi-4-carrier": 1,
-      "lower-sill": 2,
+      "fit-gauge": 1,
       "foot-pad": 4,
+      "screen-retaining-rail": 2,
       "door-handle": 1,
+      "fan-120-bezel": 1,
+      "cable-comb": 2,
       "deck-locator": 4,
-      "screen-retaining-rail": 2
+      "side-index-accent": 1
     },
-    "triangles": 72280,
-    "estimate_g": 543.36,
+    "triangles": 50856,
+    "estimate_g": 256.51,
     "physical_test": "pending"
   },
   "P2S-Jade-White-Logo": {
@@ -123,8 +107,8 @@
     "parts": {
       "side-quantz-insert": 1
     },
-    "triangles": 6784,
-    "estimate_g": 8.44,
+    "triangles": 2668,
+    "estimate_g": 0.67,
     "physical_test": "pending"
   },
   "A1-mini-Charcoal-Core": {
@@ -133,24 +117,20 @@
     "colors": [
       "#000000"
     ],
-    "plates": 4,
+    "plates": 3,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
+      "screen-bezel": 1,
+      "deck-locator": 4,
       "pi-4-carrier": 1,
       "foot-pad": 4,
-      "deck-locator": 4,
-      "screen-retaining-rail": 2,
-      "side-index-accent": 1,
-      "screen-bezel": 1,
-      "door-handle": 1,
-      "side-badge-carrier": 1,
-      "lower-sill": 2,
       "fit-gauge": 1,
-      "cable-comb": 2
+      "side-index-accent": 1,
+      "cable-comb": 2,
+      "screen-retaining-rail": 2,
+      "door-handle": 1
     },
-    "triangles": 68928,
-    "estimate_g": 497.99,
+    "triangles": 47504,
+    "estimate_g": 220.54,
     "physical_test": "pending"
   },
   "A1-mini-Jade-White-Logo": {
@@ -163,8 +143,8 @@
     "parts": {
       "side-quantz-insert": 1
     },
-    "triangles": 6784,
-    "estimate_g": 8.53,
+    "triangles": 2668,
+    "estimate_g": 0.76,
     "physical_test": "pending"
   },
   "A1-mini-Charcoal-Fan": {
@@ -209,26 +189,22 @@
     "colors": [
       "#7F7E83"
     ],
-    "plates": 3,
+    "plates": 2,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
-      "side-badge-carrier": 1,
+      "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "cable-comb": 2,
+      "foot-pad": 4,
+      "screen-retaining-rail": 2,
+      "door-handle": 1,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
-      "pi-4-carrier": 1,
-      "lower-sill": 2,
-      "foot-pad": 4,
-      "door-handle": 1,
-      "side-quantz-insert": 1,
+      "cable-comb": 2,
       "deck-locator": 4,
-      "screen-retaining-rail": 2
+      "side-quantz-insert": 1
     },
-    "triangles": 79064,
-    "estimate_g": 492.46,
+    "triangles": 53524,
+    "estimate_g": 229.12,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Core": {
@@ -237,26 +213,22 @@
     "colors": [
       "#00AE42"
     ],
-    "plates": 3,
+    "plates": 2,
     "parts": {
-      "corner-spine-right": 3,
-      "corner-spine": 3,
       "screen-bezel": 1,
-      "side-badge-carrier": 1,
+      "pi-4-carrier": 1,
       "fit-gauge": 1,
-      "cable-comb": 2,
+      "foot-pad": 4,
+      "screen-retaining-rail": 2,
+      "door-handle": 1,
       "side-index-accent": 1,
       "fan-120-bezel": 1,
-      "pi-4-carrier": 1,
-      "lower-sill": 2,
-      "foot-pad": 4,
-      "door-handle": 1,
-      "side-quantz-insert": 1,
+      "cable-comb": 2,
       "deck-locator": 4,
-      "screen-retaining-rail": 2
+      "side-quantz-insert": 1
     },
-    "triangles": 79064,
-    "estimate_g": 499.68,
+    "triangles": 53524,
+    "estimate_g": 229.24,
     "physical_test": "pending"
   },
   "P2S-ABS-Green-Accent": {

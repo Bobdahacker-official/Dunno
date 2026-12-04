@@ -1,16 +1,16 @@
 # Quantz Enclosed B1
 
-A compact DIY CoreXY enclosure with curved Charcoal corners, smoked glazing, a recessed landscape touchscreen and the Quantz wordmark on the right side.
+Revision 2 of the DIY CoreXY enclosure uses two continuous satin-gray aluminum wraps, a smoke-tinted door, a recessed landscape touchscreen and a direct-applied Quantz wordmark.
 
-![Quantz Enclosed B1 with AMS 2 Pro, assembly visualization](Views/AMS-2-Pro-Full.jpg)
+![Quantz Enclosed B1, front-right assembled studio rendering](Views/B1-Studio.jpg)
 
-[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
+[**All CAD, STLs and print projects**](Quantz-Enclosed-B1-All-Files.zip) · [Build guide](BUILD.md) · [Feeder setup](FEEDERS.md) · [Materials guide](MATERIALS.md) · [Exterior design and references](Design.md) · [Door open](Views/B1-Open.jpg) · [Recessed screen close-up](Views/Recessed-Screen-Detail.jpg)
 
 ## Choose your feeder
 
 | Version | Build pack | Assembled view |
 | --- | --- | --- |
-| **No-AMS** · Direct feed with the metal spool saddle and bearing plates. | [ZIP](Variants/Quantz-Enclosed-B1-No-AMS.zip) | [Full](Views/No-AMS-Full.jpg) |
+| **No-AMS** · Direct feed from the separate rear spool rack. | [ZIP](Variants/Quantz-Enclosed-B1-No-AMS.zip) | [Full](Views/No-AMS-Full.jpg) |
 | **AMS-Lite** · Factory stand on an adjustable bench dock, with four labelled filament routes. | [ZIP](Variants/Quantz-Enclosed-B1-AMS-Lite.zip) | [Full](Views/AMS-Lite-Full.jpg) |
 | **AMS** · Metal roof tray and adjustable locators for the original AMS. | [ZIP](Variants/Quantz-Enclosed-B1-AMS.zip) | [Full](Views/AMS-Full.jpg) |
 | **AMS-2-Pro** · Roof tray, Pro stops and a separate cable-gland position. | [ZIP](Variants/Quantz-Enclosed-B1-AMS-2-Pro.zip) | [Full](Views/AMS-2-Pro-Full.jpg) |
@@ -24,7 +24,7 @@ All packs include the recessed screen model and clamps, Pi carrier, real V0.2r1 
 - **P1S and H2S:** [P1S PLA Mix](Profiles/Quantz-B1-P1S-PLA-Mix-Core.3mf) and [H2S PLA Mix](Profiles/Quantz-B1-H2S-PLA-Mix-Core.3mf).
 
 
-The common B1 chassis measures **362 × 432 × 438 mm** without a feeder. The motion platform is a **Voron V0.2r1** with a nominal 120 mm cube build volume. B1 STL parts are segmented for build plates down to the A1 mini. A compatible Klipper bridge and cutter setup are separate hardware for automatic filament changes.
+The common B1 chassis measures **362 × 438 × 438 mm** without a feeder. The motion platform is a **Voron V0.2r1** with a nominal 120 mm cube build volume. B1 STL parts are segmented for build plates down to the A1 mini. A compatible Klipper bridge and cutter setup are separate hardware for automatic filament changes.
 
 The reports record digital fit and slicing checks. Assembly renders show the supplied mounts together with example purchased hardware. Physical commissioning is pending.
 
