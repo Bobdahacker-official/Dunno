@@ -1,0 +1,32 @@
+{
+  "printer": "Bambu Lab P2S",
+  "machine_profile": "0.4 mm nozzle",
+  "nominal_size_mm": [
+    124.0,
+    132.0,
+    106.0
+  ],
+  "connected_solids": 1,
+  "triangles": 3292,
+  "mesh_sha256": "f5993405d2a746c8aed599a53daec52bee2a71bb03e7cd7d231af143cd032439",
+  "print_file_sha256": "acc080c5ccab2ab5027b487a8d1eabbbdf37f243fd1fc8a1f1161b69ca8415f2",
+  "slicer": {
+    "petg-basic": {
+      "grams": 166.0,
+      "minutes": 249,
+      "warnings": "",
+      "plate": 1,
+      "supports_enabled": false,
+      "triangles": 3292
+    },
+    "pla-matte": {
+      "grams": 186.4,
+      "minutes": 203,
+      "warnings": "",
+      "plate": 1,
+      "supports_enabled": false,
+      "triangles": 3292
+    }
+  },
+  "physical_fit_and_print": "pending"
+}
