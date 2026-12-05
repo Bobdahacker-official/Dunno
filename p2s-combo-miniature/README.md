@@ -1,5 +1,7 @@
 # Bambu Lab P2S Combo miniature
 
+[**Detailed XL version, 24.6 cm tall**](XL/README.md)
+
 [**Download the one-piece P2S print project**](P2S-Combo-Miniature.3mf)
 
 A roughly 1:4 display model of the P2S Combo. It has the raised left-hand screen, rounded cabinet, door pull, side lift recesses, rear waste outlet and vents. The front shows the toolhead, guide rails and build plate. The AMS 2 Pro housing and its four reels are built into the top.
